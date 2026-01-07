@@ -1,0 +1,107 @@
+
+/* ============================
+   TÔNG MÀU CAM CHỦ ĐẠO
+============================ */
+.text-orange {
+    color: #ff6600 !important;
+}
+
+.btn-orange {
+    background-color: transparent;
+    border: 2px solid #ff6600;
+    color: #ff6600;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border-radius: 20px;
+    padding: 6px 12px;
+}
+
+.btn-orange:hover {
+    background-color: #ff6600;
+    color: white;
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgba(255, 102, 0, 0.6);
+}
+
+
+
+/* ============================
+   CARD PHIM
+============================ */
+.movie-card {
+    overflow: hidden;
+    transition: all 0.4s ease;
+    border: 2px solid #ffb366;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.movie-card img {
+    height: 320px;
+    object-fit: cover;
+    transition: all 0.4s ease;
+}
+
+/* Hiệu ứng khi di chuột vào card */
+.movie-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 6px 20px rgba(255, 102, 0, 0.3);
+    border-color: #ff6600;
+}
+
+.movie-card:hover img {
+    transform: scale(1.1);
+    filter: brightness(0.8);
+}
+
+/* ============================
+   TIÊU ĐỀ
+============================ */
+.theloai-show-container h2 {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ============================
+   KHUNG TOÀN TRANG
+============================ */
+.theloai-show-container {
+    color: #ff6600;
+}
+
+/* ============================
+   HIỆU ỨNG CHỮ CAM KHI DI CHUỘT
+============================ */
+.movie-card .card-body h6,
+.movie-card .card-body a {
+    color: #ff6600 !important;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+/* Khi di chuột vào card hoặc text */
+.movie-card:hover .card-body h6,
+.movie-card:hover .card-body a,
+.movie-card .card-body a:hover {
+    color: #e65c00 !important;
+    text-shadow: 0 0 5px rgba(255, 102, 0, 0.4);
+}
+
+/* ============================
+   FIX LỖI KHÔNG CLICK ĐƯỢC NÚT
+============================ */
+.movie-card img {
+    position: relative;
+    z-index: 1;
+}
+
+.movie-card .card-body {
+    position: relative;
+    z-index: 2;
+}
+
+.btn-orange {
+    position: relative;
+    z-index: 3;
+    pointer-events: auto;
+}

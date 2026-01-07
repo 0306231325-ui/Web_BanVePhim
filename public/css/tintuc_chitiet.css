@@ -1,0 +1,60 @@
+/* ===============================
+   🔸 CHI TIẾT TIN TỨC
+=============================== */
+
+/* Hình ảnh chính */
+.main-image {
+    border-radius: 1rem;
+    max-height: 450px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.main-image:hover {
+    transform: scale(1.02);
+}
+
+/* Nội dung bài viết */
+.news-content {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    text-align: justify;
+    color: #343a40;
+    padding: 0 10px;
+}
+
+/* Card tin khác */
+.news-card {
+    border-radius: 1rem;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    overflow: hidden;
+}
+
+.news-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(255, 193, 7, 0.35);
+}
+
+/* Ảnh trong card */
+.news-card img {
+    height: 200px;
+    object-fit: cover;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+/* Tiêu đề tin khác */
+.news-card h6 {
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-image {
+        max-height: 300px;
+    }
+    .news-card img {
+        height: 180px;
+    }
+}

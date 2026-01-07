@@ -1,0 +1,87 @@
+/* public/css/ct_dienvien.css */
+
+/* Toàn bộ body */
+body {
+    background: #fff5eb;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container chính */
+.container {
+    color: #ff6600;
+    background: linear-gradient(135deg, #fff8f0, #ffe5cc);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    margin-top: 40px;
+}
+
+/* Tiêu đề diễn viên */
+.container h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+
+/* Ảnh diễn viên */
+.container img {
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    max-height: 450px;
+    object-fit: cover;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+/* Tiểu sử */
+.container p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+}
+
+/* Tiêu đề phụ */
+.container h4 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+/* Danh sách phim */
+.list-group-item {
+    background-color: #fff3e6;
+    border: 1px solid #ff9933;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.list-group-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Vai diễn nhỏ */
+.list-group-item small {
+    font-style: italic;
+    color: #cc6600;
+}
+
+/* Hiệu ứng cho responsive */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+    }
+    .container h2 {
+        font-size: 2rem;
+    }
+    .container img {
+        max-height: 300px;
+        margin-bottom: 20px;
+    }
+}

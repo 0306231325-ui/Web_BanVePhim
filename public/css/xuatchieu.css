@@ -1,0 +1,56 @@
+/* Toàn trang */
+.container h2 {
+    color: #ff8800 !important; /* Tiêu đề chính màu cam */
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+/* Tên rạp */
+h4 {
+    color: #ff8800;
+    font-weight: 600;
+}
+
+/* Ngày chiếu */
+h6 {
+    color: #ffb84d; /* Cam nhạt hơn chút */
+}
+
+/* Danh sách giờ chiếu */
+.suat-chieu-list {
+    display: flex;
+    flex-wrap: wrap;           /* Cho phép xuống hàng nếu tràn */
+    gap: 8px;                  /* Khoảng cách giữa các nút */
+    align-items: center;       /* Căn giữa theo chiều dọc */
+}
+
+/* Nút giờ chiếu */
+.btn-gio {
+    min-width: 55px;           /* Kích thước nhỏ gọn */
+    font-size: 14px;
+    padding: 5px 8px;
+    text-align: center;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    color: #ff8800;            /* 🔸 Chữ màu cam */
+    border-color: #ff8800;     /* Viền cam */
+    background-color: transparent;
+}
+
+.btn-gio:hover {
+    background-color: #ff8800; /* 🔸 Nền cam khi hover */
+    color: #fff;               /* Chữ trắng khi hover */
+    transform: scale(1.05);
+}
+
+/* Khi không có suất chiếu */
+.text-muted {
+    color: #999 !important;
+}
+.ten-rap {
+    color: #ff8800 !important;  /* Màu cam chủ đạo */
+}

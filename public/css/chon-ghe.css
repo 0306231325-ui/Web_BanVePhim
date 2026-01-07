@@ -1,0 +1,67 @@
+/* --- Tổng thể --- */
+body {
+    background-color: #f8f9fa;
+}
+
+.seat-map {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
+    gap: 6px;
+    justify-items: center;
+}
+
+.seat {
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 500;
+    border: 1px solid transparent;
+}
+
+/* --- Trạng thái ghế --- */
+.seat.available {
+    background-color: #d4edda;
+    border: 1px solid #28a745;
+}
+.seat.available:hover {
+    background-color: #b6e7c4;
+}
+
+.seat.selected {
+    background-color: #ff9800;
+    color: white;
+    border: 1px solid #e68900;
+}
+
+.seat.booked {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+    border: 1px solid #999;
+}
+
+/* --- Sidebar --- */
+.sidebar {
+    position: sticky;
+    top: 100px;
+}
+
+/* --- Màn hình rạp --- */
+.screen {
+    background-color: #ddd;
+    height: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 80%;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2) inset;
+}
+.screen-label {
+    text-align: center;
+    font-weight: 600;
+    color: #555;
+}

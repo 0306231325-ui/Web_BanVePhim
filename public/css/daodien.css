@@ -1,0 +1,47 @@
+.card {
+  transition: transform 0.3s ease;
+  border-radius: 15px;
+  border: 2px solid orange;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 25px rgba(255, 165, 0, 0.4);
+}
+
+.card-img-top {
+  height: 300px;
+  object-fit: cover;
+  border-top-left-radius: 13px;
+  border-top-right-radius: 13px;
+  border-bottom: 2px solid orange;
+}
+
+/* Màu cam orange cho tất cả chữ */
+.card-title {
+  color: orange !important;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.card-text {
+  color: orange;
+  line-height: 1.5;
+}
+
+.card-body h6 {
+  color: orange;
+  font-weight: bold;
+  border-bottom: 1px solid orange;
+  padding-bottom: 5px;
+}
+
+.list-unstyled li {
+  color: orange;
+  padding: 2px 0;
+}
+
+.text-muted {
+  color: orange !important;
+  font-style: italic;
+}

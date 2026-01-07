@@ -1,0 +1,66 @@
+/* --- Màu chủ đạo --- */
+.text-orange {
+    color: #ff8c00 !important; /* cam đậm */
+}
+
+/* --- Card diễn viên --- */
+.dienvien-card {
+    border: 2px solid #e0e0e0; /* viền xám nhạt */
+    border-radius: 0.75rem;
+    overflow: hidden;
+    background-color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.dienvien-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+    border-color: #ff8c00; /* viền chuyển sang cam khi hover */
+}
+
+/* --- Ảnh diễn viên --- */
+.dienvien-img {
+    height: 350px;
+    width: 100%;
+    object-fit: cover;
+    border-bottom: 2px solid #e0e0e0;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.dienvien-card:hover .dienvien-img {
+    transform: scale(1.05);
+    filter: brightness(1.05);
+}
+
+/* --- Tiêu đề và nút --- */
+.card-title {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.btn-outline-orange {
+    border: 2px solid #ff8c00;
+    color: #ff8c00;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border-radius: 0.5rem;
+}
+
+.btn-outline-orange:hover {
+    background-color: #ff8c00;
+    color: #fff;
+}
+
+/* --- Hiệu ứng fade-in nhẹ khi load --- */
+.dienvien-card {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
